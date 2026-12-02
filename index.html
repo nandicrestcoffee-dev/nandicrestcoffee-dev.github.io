@@ -526,7 +526,7 @@
                 Connect Directly With Our Desk
               </h2>
               <p class="text-sm sm:text-base text-sand/80 mt-3 leading-relaxed">
-                Request FOB or CIF quotes, compare sea freight and air freight options, order samples, or connect with our team via email.
+                Request FOB or CIF quotes, compare sea freight and air freight options, order samples, or connect with our team via email or WhatsApp.
               </p>
             </div>
 
@@ -550,6 +550,19 @@
               <p class="text-xs text-sand/65">
                 Nandi Hills & Nairobi, Kenya • FOB & CIF • Sea & Air Freight
               </p>
+            </div>
+
+            <!-- WhatsApp Direct Button -->
+            <div class="pt-1">
+              <a
+                href="https://wa.me/971581394112?text=Hello%20Nandi%20Crest%20Coffee%2C%20I%20would%20like%20to%20inquire%20about%20FOB%20%2F%20CIF%20coffee%20orders."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm px-6 py-3.5 transition shadow-lg"
+              >
+                <span>Chat on WhatsApp (+971 58 139 4112)</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
 
             <div class="flex flex-wrap gap-3 text-xs">
@@ -620,42 +633,38 @@
                   </select>
                 </div>
                 <div>
-                  <label for="destination-port" class="block text-xs uppercase tracking-wider text-sand/75 mb-2">
-                    Port / Airport & Quantity
+                  <label for="buyer-volume" class="block text-xs uppercase tracking-wider text-sand/75 mb-2">
+                    Estimated Volume / Destination
                   </label>
                   <input
-                    id="destination-port"
+                    id="buyer-volume"
                     type="text"
-                    placeholder="e.g., CIF Hamburg (Sea) or Air Sample"
+                    placeholder="e.g. 1x20ft FCL to Jebel Ali / 5kg Air Sample"
                     class="w-full rounded-xl bg-obsidian/80 border border-gold/20 focus:border-gold focus:outline-none px-4 py-3 text-sm text-cream placeholder:text-sand/40"
                   />
                 </div>
               </div>
 
               <div>
-                <label for="inquiry-notes" class="block text-xs uppercase tracking-wider text-sand/75 mb-2">
-                  Notes & Requirements
+                <label for="buyer-message" class="block text-xs uppercase tracking-wider text-sand/75 mb-2">
+                  Message / Grade Requirements
                 </label>
                 <textarea
-                  id="inquiry-notes"
+                  id="buyer-message"
                   rows="4"
-                  placeholder="Specify grade (AA/AB), FOB or CIF preference, sea or air delivery, target schedule, or sample needs..."
+                  required
+                  placeholder="Specify AA/AB grade, sample request, or target shipment window..."
                   class="w-full rounded-xl bg-obsidian/80 border border-gold/20 focus:border-gold focus:outline-none px-4 py-3 text-sm text-cream placeholder:text-sand/40"
                 ></textarea>
               </div>
 
-              <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
-                <p id="form-status" class="text-xs text-sand/70">
-                  Opens your email app addressed to <span class="text-gold">nandicrestcoffee@gmail.com</span>.
-                </p>
-                <button
-                  type="submit"
-                  class="inline-flex items-center gap-2 rounded-full bg-gold hover:bg-goldLight text-obsidian font-semibold text-sm px-6 py-3.5 transition shadow-gold"
-                >
-                  <span>Compose Email</span>
-                  <span aria-hidden="true">→</span>
-                </button>
-              </div>
+              <button
+                type="submit"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full bg-gold hover:bg-goldLight text-obsidian font-semibold text-sm px-7 py-3.5 transition shadow-gold"
+              >
+                <span>Open Email Inquiry</span>
+                <span aria-hidden="true">→</span>
+              </button>
             </form>
           </div>
         </div>
@@ -663,157 +672,81 @@
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-gold/15 bg-obsidian py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-gold/10">
-        <div>
-          <div class="font-serif text-2xl font-semibold text-cream">
-            Nandi Crest <span class="text-gold">Coffee</span>
-          </div>
-          <p class="text-xs text-sand/70 mt-1">
-            High-Altitude Kenyan Arabica • FOB & CIF • Sea & Air Freight • Nandi Hills & Nairobi
-          </p>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm">
-          <a href="mailto:nandicrestcoffee@gmail.com" class="text-gold hover:underline">
-            nandicrestcoffee@gmail.com
-          </a>
-          <span class="text-sand/30">•</span>
-          <a href="https://nandicrestcoffee-dev.github.io/" class="text-sand/80 hover:text-gold transition">
-            EN
-          </a>
-          <a href="https://nandicrestcoffee-dev.github.io/Nandi-Crest-Coffee-RU/" class="text-sand/80 hover:text-gold transition">
-            RU
-          </a>
-          <span class="text-sand/30">•</span>
-          <a
-            href="https://nandicrestcoffee.blogspot.com/?m=1"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-sand/80 hover:text-gold transition"
-          >
-            Blog ↗
-          </a>
-        </div>
-      </div>
-
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-sand/55">
-        <p>© <span id="year"></span> Nandi Crest Coffee. All rights reserved.</p>
-        <p>FOB & CIF • Sea Freight & Air Freight • Kenya Trade Desk</p>
-      </div>
+  <footer class="border-t border-gold/15 bg-obsidian py-8 text-center text-xs text-sand/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> Nandi Crest Coffee — Nandi Hills & Nairobi, Kenya.</p>
+      <p>FOB Mombasa • CIF • Sea Freight & Air Freight</p>
     </div>
   </footer>
 
   <script>
+    // Year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Guaranteed image loader: tries repo files first (relative + raw GitHub), then guaranteed inline SVG fallback
-    function makeFallbackSvg(label) {
-      const safe = (label || 'Nandi Crest Coffee').replace(/[<>&"]/g, '');
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
-        <defs>
-          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#1E3328"/>
-            <stop offset="55%" stop-color="#241A16"/>
-            <stop offset="100%" stop-color="#0E0B0A"/>
-          </linearGradient>
-        </defs>
-        <rect width="1200" height="800" fill="url(#bg)"/>
-        <circle cx="600" cy="340" r="150" fill="none" stroke="#C89D54" stroke-opacity="0.35" stroke-width="2"/>
-        <text x="600" y="330" text-anchor="middle" fill="#E0BE82" font-family="Georgia, serif" font-size="44" font-weight="bold">NANDI CREST COFFEE</text>
-        <text x="600" y="385" text-anchor="middle" fill="#F6F1EA" fill-opacity="0.85" font-family="sans-serif" font-size="24">${safe}</text>
-        <text x="600" y="435" text-anchor="middle" fill="#C89D54" font-family="sans-serif" font-size="18" letter-spacing="3">KENYAN ARABICA • FOB & CIF • SEA & AIR</text>
-      </svg>`;
-      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
-    }
-
-    document.querySelectorAll('img[data-repo-img]').forEach((img) => {
-      const names = img.getAttribute('data-repo-img').split(',').map((s) => s.trim()).filter(Boolean);
-      const candidates = [];
-      names.forEach((n) => {
-        candidates.push('./' + encodeURIComponent(n));
-        candidates.push('https://raw.githubusercontent.com/nandicrestcoffee-dev/nandicrestcoffee-dev.github.io/main/' + encodeURIComponent(n));
-      });
-      candidates.push(makeFallbackSvg(img.getAttribute('data-label')));
-
-      let idx = 0;
-      const tryNext = () => {
-        if (idx < candidates.length) {
-          img.src = candidates[idx++];
-        }
-      };
-      img.addEventListener('error', tryNext);
-      tryNext();
-    });
-
-    // Mobile menu toggle
+    // Mobile Menu Toggle
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const iconOpen = document.getElementById('menu-icon-open');
     const iconClose = document.getElementById('menu-icon-close');
 
-    menuBtn?.addEventListener('click', () => {
-      const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
-      menuBtn.setAttribute('aria-expanded', String(!isExpanded));
-      mobileMenu.classList.toggle('hidden');
-      iconOpen.classList.toggle('hidden');
-      iconClose.classList.toggle('hidden');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
     });
 
     document.querySelectorAll('.mobile-link').forEach((link) => {
       link.addEventListener('click', () => {
         mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
         iconOpen.classList.remove('hidden');
         iconClose.classList.add('hidden');
-        menuBtn?.setAttribute('aria-expanded', 'false');
       });
     });
 
-    // Copy email helper
+    // Copy Email
     const copyBtn = document.getElementById('copy-email-btn');
     const copyLabel = document.getElementById('copy-email-label');
-    const tradeEmail = 'nandicrestcoffee@gmail.com';
-
-    copyBtn?.addEventListener('click', async () => {
+    copyBtn.addEventListener('click', async () => {
       try {
-        await navigator.clipboard.writeText(tradeEmail);
+        await navigator.clipboard.writeText('nandicrestcoffee@gmail.com');
         copyLabel.textContent = 'Copied!';
         setTimeout(() => {
           copyLabel.textContent = 'Copy Email';
         }, 2000);
       } catch {
-        copyLabel.textContent = tradeEmail;
+        copyLabel.textContent = 'nandicrestcoffee@gmail.com';
       }
     });
 
-    // Compose pre-filled mailto inquiry
-    const inquiryForm = document.getElementById('trade-inquiry-form');
-    const formStatus = document.getElementById('form-status');
-
-    inquiryForm?.addEventListener('submit', (e) => {
+    // Trade Inquiry Form -> Mailto
+    document.getElementById('trade-inquiry-form').addEventListener('submit', function (e) {
       e.preventDefault();
       const name = document.getElementById('buyer-name').value.trim();
       const email = document.getElementById('buyer-email').value.trim();
-      const termMode = document.getElementById('incoterm-mode').value;
-      const destVol = document.getElementById('destination-port').value.trim();
-      const notes = document.getElementById('inquiry-notes').value.trim();
+      const mode = document.getElementById('incoterm-mode').value;
+      const volume = document.getElementById('buyer-volume').value.trim();
+      const message = document.getElementById('buyer-message').value.trim();
 
-      const subject = encodeURIComponent(`${termMode} Inquiry — ${name}`);
-      const bodyLines = [
-        `Name / Company: ${name}`,
-        `Reply Email: ${email}`,
-        `Term & Shipping Mode: ${termMode}`,
-        destVol ? `Destination / Quantity: ${destVol}` : null,
-        '',
-        'Details:',
-        notes || 'Please share FOB/CIF offer, sea/air freight options, and specs.'
-      ].filter(Boolean);
+      const subject = encodeURIComponent(`Trade Inquiry (${mode}) — ${name}`);
+      const body = encodeURIComponent(
+        `Name / Company: ${name}\nEmail: ${email}\nTerm & Shipping Mode: ${mode}\nVolume / Destination: ${volume || 'N/A'}\n\nMessage:\n${message}`
+      );
+      window.location.href = `mailto:nandicrestcoffee@gmail.com?subject=${subject}&body=${body}`;
+    });
 
-      const body = encodeURIComponent(bodyLines.join('\n'));
-      window.location.href = `mailto:${tradeEmail}?subject=${subject}&body=${body}`;
-      formStatus.textContent = `Prepared email for ${tradeEmail}.`;
+    // Repository Image Loader with Fallback
+    document.querySelectorAll('img[data-repo-img]').forEach((img) => {
+      const candidates = img.getAttribute('data-repo-img').split(',').map((s) => s.trim()).filter(Boolean);
+      let idx = 0;
+      const tryNext = () => {
+        if (idx < candidates.length) {
+          img.src = './' + candidates[idx++];
+        }
+      };
+      img.addEventListener('error', tryNext);
+      tryNext();
     });
   </script>
 </body>
